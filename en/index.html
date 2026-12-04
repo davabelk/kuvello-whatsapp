@@ -2,26 +2,181 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kuvello — WhatsApp appointment bot for businesses</title>
-<meta name="description" content="A WhatsApp bot that books, moves and cancels appointments, sends reminders and answers common questions — on the number your customers already know.">
-<link rel="stylesheet" href="../site.css">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b5e57">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuvello — Your business WhatsApp answers</title>
+<meta name="description" content="Kuvello answers your customers on your business WhatsApp: opening hours, prices and routine questions, plus booking, moving and cancelling appointments and reminders. On the number your customers already know.">
+<meta property="og:site_name" content="Kuvello">
+<meta property="og:title" content="Kuvello — Your business WhatsApp answers">
+<meta property="og:description" content="Kuvello answers your customers on your business WhatsApp: opening hours, prices and routine questions, plus booking, moving and cancelling appointments and reminders. On the number your customers already know.">
+<meta property="og:url" content="https://kuvello.com/en/">
+<meta property="og:image" content="https://kuvello.com/og-image.svg">
 <link rel="canonical" href="https://kuvello.com/en/">
 <link rel="alternate" hreflang="he" href="https://kuvello.com/">
 <link rel="alternate" hreflang="en" href="https://kuvello.com/en/">
-<meta property="og:site_name" content="Kuvello">
-<meta property="og:title" content="Kuvello — WhatsApp appointment bot for businesses">
-<meta property="og:description" content="A WhatsApp bot that books, moves and cancels appointments, sends reminders and answers common questions — on the number your customers already know.">
-<meta property="og:image" content="https://kuvello.com/og-image.svg">
+<link rel="stylesheet" href="/assets/kuvello.css">
+<link rel="preload" href="/assets/fonts/IBMPlexSansHebrew-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0A6F64">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="logo" href="../en/">Kuvello</a><nav aria-label="Home"><a href="../en/#how">How it works</a><a href="../en/#price">Pricing</a><a href="../en/#faq">FAQ</a><a href="../en/contact.html">Contact</a><a class="lang" href="../" hreflang="he" lang="he">עברית</a></nav></div></header>
-<main id="main" class="wrap">
-<h1>Customers book on WhatsApp. The bot does the rest.</h1><p class="lead">Kuvello answers your business's WhatsApp: it books, moves and cancels appointments, sends a reminder before each one, answers hours, prices and location — and hands your team anything that needs a person.</p><h2>For every business that works by appointment</h2><ul class="types"><li>Dental clinics</li><li>Aesthetic clinics</li><li>Medical clinics</li><li>Hair and beauty</li><li>Fitness studios</li><li>Garages</li><li>Offices and consultants</li><li>Private lessons</li><li>Any business with a diary</li></ul><h2>What the bot does</h2><div class="grid three"><div class="card"><h3>Booking in a few taps</h3><p>The customer picks a day and a time from a list inside WhatsApp, types a name — and it is in the diary.</p></div><div class="card"><h3>Moving and cancelling</h3><p>Customers move or cancel on their own, with a confirmation before any cancellation.</p></div><div class="card"><h3>Reminders</h3><p>A reminder before the appointment with buttons: I will be there, change time, cancel.</p></div><div class="card"><h3>Fixed answers</h3><p>Opening hours, prices, address and what to bring — in sentences the business approved.</p></div><div class="card"><h3>Hand-over to staff</h3><p>Anyone who asks for a person, or writes something the bot does not understand, gets the phone number or leaves a message for the team.</p></div><div class="card"><h3>Stops when asked</h3><p>A customer who writes "stop" gets no more messages.</p></div></div><h2>What it looks like</h2><div class="chat" aria-label="What it looks like"><div class="msg me">Hi, can I book a haircut?</div><div class="msg bot">Happy to. Which day?<span class="row">☰ Choose a day</span></div><div class="msg me">Thursday 19.11</div><div class="msg bot">What time on Thursday 19.11?<span class="row">☰ Choose a time</span></div><div class="msg me">10:30</div><div class="msg bot">Your full name, please?</div><div class="msg me">Noa Levi</div><div class="msg bot">Your appointment is booked: haircut, Thursday 19.11 at 10:30. See you then!</div></div><h2 id="how">How a business connects</h2><p>Connecting takes about 10 minutes, from a phone. We send you a personal link, and then:</p><ol class="steps"><li>Open the link and tap "Start". A Meta window opens.</li><li>Log in with the Facebook account that runs the business.</li><li>Choose the number you already use in the WhatsApp Business app. The app and your chats stay.</li><li>Confirm Meta's message in the app and type the code.</li><li>Check the business name and allow the two permissions Meta shows.</li><li>Add a payment card in WhatsApp Manager — Meta bills the business directly for messages. It can wait.</li></ol><p>From the first minute the bot answers customers who wrote to you. Reminders and other messages the business starts switch on by themselves, each as soon as Meta approves its template (usually within 24 hours).</p><h2 id="price">Pricing</h2><div class="card"><p class="price"><a href="mailto:support@kuvello.com">For details and pricing — send us a message</a></p><p><a href="mailto:support@kuvello.com">support@kuvello.com</a></p><p>Separately, Meta bills the business directly for messages the business sends, at Meta's own rates.</p></div><h2 id="faq">Questions</h2><details><summary>Do I need a new number?</summary><p>No. You connect the number you have, and the app keeps working. You can still answer yourself from the app.</p></details><details><summary>What if a customer writes something urgent?</summary><p>The bot never diagnoses or improvises. Its behaviour is written in advance: offer a time, and if none fits, the business's phone or a message for the team. For clinics, outside opening hours, it also gives the emergency number.</p></details><details><summary>Who writes the replies?</summary><p>The sentences are fixed and approved in advance. A language model never writes messages to customers.</p></details><details><summary>How long does setup take?</summary><p>Connecting takes about 10 minutes. Hours, services and prices are set up together, and then the bot answers.</p></details><details><summary>Who pays Meta?</summary><p>The business, directly to Meta, for messages the business sends (such as reminders). Kuvello takes no commission on messages.</p></details><details><summary>What about privacy?</summary><p>Only what an appointment needs: the WhatsApp number, a name, the appointment and the conversation. Conversation transcripts are deleted after 30 days. No ID numbers or payment details are asked for. Full details in the privacy policy.</p></details><details><summary>Which language?</summary><p>The bot speaks Hebrew.</p></details><h2>Want to hear more? Write to us</h2><a class="btn" href="mailto:support@kuvello.com">support@kuvello.com</a>
+<div class="site" lang="en" dir="ltr">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="Kuvello">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h18a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H15l-6.4 4.6a.7.7 0 0 1-1.1-.6V25H7a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5z" fill="var(--teal)"/><rect x="9" y="9" width="14" height="11" rx="2" fill="var(--bg)"/><rect x="9" y="9" width="14" height="3" rx="1.5" fill="var(--sun)"/><circle cx="19" cy="16.2" r="1.9" fill="var(--coral)"/></svg>
+      <b>Kuvello</b>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="#ask">What it does</a><a href="#start">Getting started</a><a href="#price">Pricing</a><a href="#faq">FAQ</a></nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language"><a href="/" hreflang="he" lang="he">עברית</a><a href="/en/" hreflang="en" lang="en" aria-current="page">English</a></div>
+      <a class="btn btn-main btn-sm" href="mailto:support@kuvello.com">Contact us</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker">A WhatsApp assistant for businesses</p>
+        <h1>Your business WhatsApp answers. <span>Even when you can't.</span></h1>
+        <p class="lead">Kuvello answers your customers on your business WhatsApp: <b>opening hours, prices and other routine questions</b>, and it <b>books, moves and cancels appointments</b> and sends reminders. Only what really needs you reaches you.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="mailto:support@kuvello.com">Contact us</a>
+          <a class="btn btn-line" href="#ask">What it does</a>
+        </div>
+        <p class="small">Or email <b>support@kuvello.com</b>. Kuvello currently talks to customers in Hebrew, for businesses in Israel.</p>
+      </div>
+
+      <div class="demo" data-demo>
+        <div class="phone" role="group" aria-label="Example chats by business type">
+          <div class="screen">
+            <div class="chead"><div class="av" data-bind="icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.6"/><circle cx="6" cy="17" r="2.6"/><path d="M8.3 8.5 19 18M8.3 15.5 19 6"/></svg></div><div class="who"><b data-bind="name">The Salon</b><small>Business account</small></div></div>
+            <div class="msgs">
+              <div class="m in">Hi Noa 👋
+
+This is a reminder about your upcoming hair colour appointment on <span class="mono">20.11</span> at <span class="mono">10:30</span> 🗓️
+
+Looking forward to seeing you! 😊<span class="t">18:00</span></div>
+              <div class="btns"><span>I'll be there</span><span>Reschedule</span><span>Cancel appointment</span></div>
+              <div class="m out">Reschedule<span class="t">18:04</span></div>
+              <div class="m in">Which day shall we book? 🗓<span class="lb">☰ Choose a day</span><span class="t">18:04</span></div>
+              <div class="m out">Sunday <span class="mono">22.11</span><span class="t">18:04</span></div>
+              <div class="m in">Sunday <span class="mono">22.11</span> — what time?<span class="lb">☰ Choose a time</span><span class="t">18:05</span></div>
+              <div class="m out"><span class="mono">17:30</span><span class="t">18:05</span></div>
+              <div class="m in ok">Your appointment has been moved: hair colour, Sunday <span class="mono">22.11</span> at <span class="mono">17:30</span>.<span class="t">18:05</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="scene" aria-live="polite"><p class="scene-title" data-bind="title">A reminder before the appointment, and she moves it herself</p><p class="done show" data-bind="done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Moved in the calendar</span></p></div>
+        <p class="types-label">The same assistant, for any business. Pick a type:</p>
+        <div class="types" role="group" aria-label="Business type"><button type="button" aria-pressed="true">Salon</button><button type="button" aria-pressed="false">Dental clinic</button><button type="button" aria-pressed="false">Garage</button><button type="button" aria-pressed="false">Fitness studio</button><button type="button" aria-pressed="false">Office</button><button type="button" aria-pressed="false">Private lessons</button></div>
+        <p class="demo-cap">Example chats, translated from Hebrew. The names, services, prices and hours are the business's own.</p>
+        <script type="application/json" class="demo-data">{"scenes": [{"key": "salon", "chip": "Salon", "name": "The Salon", "title": "A reminder before the appointment, and she moves it herself", "done": "Moved in the calendar", "script": [{"who": "b", "html": "Hi Noa 👋\n\nThis is a reminder about your upcoming hair colour appointment on <span class=\"mono\">20.11<\/span> at <span class=\"mono\">10:30<\/span> 🗓️\n\nLooking forward to seeing you! 😊", "t": "18:00", "btns": ["I'll be there", "Reschedule", "Cancel appointment"]}, {"who": "c", "html": "Reschedule", "t": "18:04"}, {"who": "b", "html": "Which day shall we book? 🗓", "t": "18:04", "lb": "☰ Choose a day"}, {"who": "c", "html": "Sunday <span class=\"mono\">22.11<\/span>", "t": "18:04"}, {"who": "b", "html": "Sunday <span class=\"mono\">22.11<\/span> — what time?", "t": "18:05", "lb": "☰ Choose a time"}, {"who": "c", "html": "<span class=\"mono\">17:30<\/span>", "t": "18:05"}, {"who": "b", "html": "Your appointment has been moved: hair colour, Sunday <span class=\"mono\">22.11<\/span> at <span class=\"mono\">17:30<\/span>.", "t": "18:05", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"7\" r=\"2.6\"/><circle cx=\"6\" cy=\"17\" r=\"2.6\"/><path d=\"M8.3 8.5 19 18M8.3 15.5 19 6\"/><\/svg>"}, {"key": "dental", "chip": "Dental clinic", "name": "The Dental Clinic", "title": "Toothache: the nearest times, without any diagnosis", "done": "Booked for today", "script": [{"who": "c", "html": "I've had a bad toothache since last night", "t": "08:12"}, {"who": "b", "html": "We're here, and we want to help as fast as we can. These are the nearest times we have:", "t": "08:12", "lb": "☰ Choose a day"}, {"who": "c", "html": "Today", "t": "08:13"}, {"who": "b", "html": "Wednesday <span class=\"mono\">18.11<\/span> — what time?", "t": "08:13", "lb": "☰ Choose a time"}, {"who": "c", "html": "<span class=\"mono\">11:30<\/span>", "t": "08:13"}, {"who": "b", "html": "What is your full name, please?", "t": "08:13"}, {"who": "c", "html": "Dana Cohen", "t": "08:14"}, {"who": "b", "html": "Your appointment is booked: check‑up, Wednesday <span class=\"mono\">18.11<\/span> at <span class=\"mono\">11:30<\/span>.", "t": "08:14", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7.6 3.6c-2.3 0-3.9 1.9-3.6 4.4.2 1.8 1 3.2 1.6 5 .6 1.9.7 4.4 1.6 6.3.4.9 1.6.9 2 0 .7-1.6.9-4.2 2.8-4.2s2.1 2.6 2.8 4.2c.4.9 1.6.9 2 0 .9-1.9 1-4.4 1.6-6.3.6-1.8 1.4-3.2 1.6-5 .3-2.5-1.3-4.4-3.6-4.4-1.6 0-2.8.9-4.4.9s-2.8-.9-4.4-.9z\"/><\/svg>"}, {"key": "garage", "chip": "Garage", "name": "The Garage", "title": "A price question, then straight to a booking", "done": "In the calendar", "script": [{"who": "c", "html": "How much is the 15,000 km service?", "t": "07:40"}, {"who": "b", "html": "15,000 km service: ₪450.\nWe'd be happy to book you an appointment too — just write to us 😊", "t": "07:40", "btns": ["Book 📅", "Opening hours 🕑", "Talk to a person 👤"]}, {"who": "c", "html": "Book 📅", "t": "07:41"}, {"who": "b", "html": "Which day shall we book? 🗓", "t": "07:41", "lb": "☰ Choose a day"}, {"who": "c", "html": "Tomorrow", "t": "07:41"}, {"who": "b", "html": "Thursday <span class=\"mono\">19.11<\/span> — what time?", "t": "07:41", "lb": "☰ Choose a time"}, {"who": "c", "html": "<span class=\"mono\">08:00<\/span>", "t": "07:42"}, {"who": "b", "html": "What is your full name, please?", "t": "07:42"}, {"who": "c", "html": "Avi Mizrahi", "t": "07:42"}, {"who": "b", "html": "Your appointment is booked: 15,000 km service, Thursday <span class=\"mono\">19.11<\/span> at <span class=\"mono\">08:00<\/span>.", "t": "07:42", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14.7 4.3a4.2 4.2 0 0 0-5 5.6L4 15.6V20h4.4l5.7-5.7a4.2 4.2 0 0 0 5.6-5l-2.8 2.8-2.8-.8-.8-2.8z\"/><\/svg>"}, {"key": "fitness", "chip": "Fitness studio", "name": "The Studio", "title": "Cancelling in two steps, and the slot opens up for someone else", "done": "Slot freed in the calendar", "script": [{"who": "c", "html": "I can't make it to tomorrow's session, can I cancel?", "t": "06:05"}, {"who": "b", "html": "We found a session in your name on <span class=\"mono\">19.11<\/span> at <span class=\"mono\">07:00<\/span>. Cancel it?", "t": "06:05", "btns": ["Yes, cancel ❌", "No, keep the appointment 📅"]}, {"who": "c", "html": "Yes, cancel ❌", "t": "06:06"}, {"who": "b", "html": "The session has been cancelled. If you'd like to book a new session, we're here.", "t": "06:06", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11\"/><\/svg>"}, {"key": "office", "chip": "Office", "name": "The Office", "title": "Asking for a person: the message is saved and waits for you", "done": "A message is waiting for you", "script": [{"who": "c", "html": "Before I book a meeting, can I talk to someone at the office?", "t": "22:15"}, {"who": "b", "html": "You can reach the office by phone during opening hours, or leave a message for the team here.", "t": "22:15", "btns": ["Leave a message"]}, {"who": "c", "html": "Leave a message", "t": "22:15"}, {"who": "b", "html": "What should we pass on to the team? You can write it here, in one message.", "t": "22:15"}, {"who": "c", "html": "I need advice about a rental contract. Please get back to me.", "t": "22:16"}, {"who": "b", "html": "Thanks, your message has been saved.", "t": "22:16", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"7\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17\"/><\/svg>"}, {"key": "lessons", "chip": "Private lessons", "name": "The Learning Centre", "title": "A routine question, answered at once in the business's own words", "done": "Answered at once", "script": [{"who": "c", "html": "Do I need to bring anything to the first lesson?", "t": "16:20"}, {"who": "b", "html": "Usually there's no special preparation needed for the lesson — just arrive a few minutes early. And if you like, we'd be happy to book you a lesson here in the chat 😊", "t": "16:20", "ok": true}], "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"var(--teal)\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/><\/svg>"}]}</script>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint" id="ask" aria-labelledby="ask-h">
+    <div class="wrap">
+      <div class="bhead"><p class="kicker">What it does</p><h2 id="ask-h">Every message gets handled</h2><p>Routine questions get an answer straight away, appointments go into your calendar, and what needs you reaches you.</p></div>
+      <div class="lanes">
+        <div class="lane q">
+          <div class="lane-h"><i></i>Routine questions</div>
+          <div class="lane-chat"><div class="m in">Are you open on Friday?</div><div class="m in">What are your prices?</div><div class="m in">Do I need to bring anything?</div></div>
+          <div class="lane-do"><b>What happens</b>An answer straight away, in sentences you approved: hours, prices, address and how to prepare.</div>
+        </div>
+        <div class="lane a">
+          <div class="lane-h"><i></i>Appointments</div>
+          <div class="lane-chat"><div class="m in">Anything free tomorrow morning?</div><div class="m in">Can I move to next week?</div><div class="m in">I can't make it tomorrow</div></div>
+          <div class="lane-do"><b>What happens</b>The customer picks a free day and time, and the appointment is booked, moved or cancelled in your calendar. A reminder goes out before each one.</div>
+        </div>
+        <div class="lane y">
+          <div class="lane-h"><i></i>What needs you</div>
+          <div class="lane-chat"><div class="m in">Can I talk to someone?</div><div class="m in">I wanted to ask about a group offer</div><div class="m in">Did you see my story?</div></div>
+          <div class="lane-do"><b>What happens</b>No answer is made up. The customer gets your phone number or leaves a message, and it waits for you.</div>
+        </div>
+      </div>
+      <p class="also">Works for any business with an appointment calendar: hair and beauty, clinics, dental and aesthetic clinics, fitness studios, garages, offices and private lessons.</p>
+    </div>
+  </section>
+
+  <section class="band" id="control" aria-labelledby="ctrl-h">
+    <div class="wrap">
+      <div class="bhead"><p class="kicker">What stays in your hands</p><h2 id="ctrl-h">You decide what your customers get</h2></div>
+      <div class="ctrl">
+        <div><h3>Same number, same app</h3><p>You connect your existing WhatsApp number. The app keeps working, and you can reply yourself at any time.</p></div>
+        <div><h3>AI that understands, replies you approved</h3><p>AI is used only to understand what the customer wrote, even in free text. The replies themselves are fixed sentences you approved in advance, and the AI doesn't write them.</p></div>
+        <div><h3>Cancelled only when confirmed</h3><p>An appointment is cancelled only after the customer explicitly confirms, and the cancellation message goes out only once the calendar shows it.</p></div>
+        <div><h3>Stop means stop</h3><p>A customer who writes “stop” gets no more messages. Conversation transcripts are deleted after 30 days.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint" id="start" aria-labelledby="start-h">
+    <div class="wrap">
+      <div class="bhead"><p class="kicker">Getting started</p><h2 id="start-h">No technical know‑how needed</h2></div>
+      <div class="start"><ol>
+        <li><h3>Write to us</h3><p>Tell us about your business, and we set up your hours, services, prices and routine answers together.</p></li>
+        <li><h3>Connect in one call</h3><p>We connect you to Meta together, on a short call. We lead every step, and you just approve on your phone. It takes about 10 minutes.</p></li>
+        <li><h3>Customers get answers</h3><p>From the first minute, anyone who writes to you gets an answer. Reminders switch on once Meta approves their template, usually within 24 hours.</p></li>
+      </ol></div>
+    </div>
+  </section>
+
+  <section class="band" id="price" aria-labelledby="price-h">
+    <div class="wrap price">
+      <div>
+        <p class="kicker">Pricing</p>
+        <h2 id="price-h">Priced for your business</h2>
+        <p>There are no fixed packages. Setup is personal, and the price depends on the size and needs of your business. Write to us and we'll tell you what it costs.</p>
+        <p>The quote spells out up front what is included, Meta's message costs too, so there are no surprises.</p>
+      </div>
+      <div class="act">
+        <a class="btn btn-main" href="mailto:support@kuvello.com">Contact us</a>
+        <span class="small"><b>support@kuvello.com</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="bhead"><p class="kicker">FAQ</p><h2 id="faq-h">What people ask us</h2></div>
+      <div class="faq">
+        <details open><summary>Do I need a new number?</summary><p>No. You connect the number you have, and the app keeps working. You can still answer yourself from the app.</p></details>
+        <details><summary>What if a customer writes something urgent?</summary><p>The bot never diagnoses or improvises. Its behaviour is written in advance: offer a time, and if none fits, the business's phone or a message for the team. For clinics, outside opening hours, it also gives the emergency number.</p></details>
+        <details><summary>Who writes the replies?</summary><p>The replies are fixed sentences you approved in advance. AI helps understand what the customer wrote, but it doesn't write the replies.</p></details>
+        <details><summary>How long does setup take?</summary><p>Connecting takes about 10 minutes. Hours, services and prices are set up together, and then the bot answers.</p></details>
+        <details><summary>Do I need to be technical?</summary><p>No. We connect you to Meta together on one short call, and you just approve on your phone.</p></details>
+        <details><summary>What about Meta's message costs?</summary><p>Meta charges for messages the business sends: always for reminders and other messages the business starts, and for replies to customers only beyond 1,000 a month per number. Your quote spells out up front what is included, so there are no surprises.</p></details>
+        <details><summary>What about privacy?</summary><p>Only what an appointment needs: the WhatsApp number, a name, the appointment and the conversation. Conversation transcripts are deleted after 30 days. No ID numbers or payment details are asked for. Full details in the privacy policy.</p></details>
+        <details><summary>Which language?</summary><p>The bot speaks Hebrew.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><p><b>Kuvello</b></p><p class="operator">Kuvello, operated by <bdi lang="he" dir="rtl">דוד בליקוב</bdi> (David Belikov), a sole proprietor (<bdi lang="he" dir="rtl">עוסק פטור</bdi>) registered in Israel.</p><p>Trading name: Kuvello · Email: <a href="mailto:support@kuvello.com">support@kuvello.com</a></p><p class="links"><a href="../en/privacy.html">Privacy policy</a><a href="../en/terms.html">Terms of service</a><a href="../en/legal.html">Legal details</a><a href="../en/contact.html">Contact</a></p><p>© 2026 Kuvello. All rights reserved.</p><p>WhatsApp is a trademark of Meta Platforms, Inc. Kuvello is independent and is not affiliated with Meta.</p></div></footer>
+<section class="closing" aria-labelledby="close-h">
+  <div class="wrap">
+    <div>
+      <h2 id="close-h">Want to see how it would work for you?</h2>
+      <p>Email <b>support@kuvello.com</b></p>
+      <p>Sunday–Thursday, 09:00–18:00 (Israel time)</p>
+    </div>
+    <a class="btn btn-main" href="mailto:support@kuvello.com">Contact us</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p class="legal">Kuvello, operated by <bdi lang="he" dir="rtl">דוד בליקוב</bdi> (David Belikov), a sole proprietor (<bdi lang="he" dir="rtl">עוסק פטור</bdi>) registered in Israel.</p>
+    <p>Trading name: Kuvello · Email: support@kuvello.com</p>
+    <nav class="links" aria-label="Links"><a href="/en/privacy.html">Privacy policy</a><a href="/en/terms.html">Terms of service</a><a href="/en/legal.html">Legal details</a><a href="/en/contact.html">Contact</a></nav>
+    <div class="attr">
+      <p>© 2026 Kuvello. All rights reserved.</p>
+      <p>WhatsApp is a trademark of Meta Platforms, Inc.</p>
+      <p>Kuvello is independent and is not affiliated with Meta.</p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="/assets/kuvello.js" defer></script>
 </body>
 </html>
